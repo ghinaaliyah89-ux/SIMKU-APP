@@ -18,7 +18,7 @@
   </div>
 
   <div class="flex gap-6">
-    <a href="simku.html">Home</a>
+    <a href="home.html">Home</a>
     <a href="riwayat.html">Riwayat</a>
     <span>batas</span>
     <span>Notifikasi</span>
@@ -29,9 +29,10 @@
 <!-- HOME -->
 <div class="max-w-5xl mx-auto p-8">
   <h2 class="text-3xl font-bold mb-8">Hallo, Ghina Lya</h2>
-  <div class="bg-red-700 text-white p-4 rounded mb-4 text-center">
-    ✔ pengeluaran hari ini masih aman
+  <div id="statusBox" class="bg-red-700 text-white p-4 rounded mb-4 text-center">
+  ✔ pengeluaran hari ini masih aman
   </div>
+
   <div class="flex gap-4 mb-4">
     <div class="bg-red-700 text-white p-4 rounded w-1/2">
       total pengeluaran hari ini <br>
@@ -59,8 +60,11 @@
 <div id="popupTambah" class="hidden fixed inset-0 bg-black/40 flex justify-center items-center">
   <div class="bg-white p-6 rounded w-80">
     <h2 class="mb-4 font-bold">Tambah Pengeluaran</h2>
+
     <input id="inputNama" placeholder="Nama" class="w-full mb-2 p-2 bg-red-700 text-white rounded">
-    <input id="inputHarga" type="number" placeholder="Harga" class="w-full mb-4 p-2 bg-red-700 text-white rounded">
+    <input id="inputHarga" type="number" placeholder="Harga" class="w-full mb-2 p-2 bg-red-700 text-white rounded">
+    <input id="inputTanggal" type="date" class="w-full mb-4 p-2 bg-red-700 text-white rounded">
+
     <div class="flex justify-between">
       <button onclick="simpanData()" class="bg-red-700 text-white px-4 py-2 rounded">
         simpan

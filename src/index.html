@@ -4,7 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>SIMKU</title>
+
+  <!-- ICON -->
   <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+
+  <!-- CSS -->
   <link href="./output.css" rel="stylesheet">
 
   <style>
@@ -43,7 +47,6 @@
 
 <!-- LANDING -->
 <div id="landing" class="page active flex flex-col items-center justify-center min-h-screen space-y-6">
-
   <div class="text-6xl text-yellow-400">
     <i class="fi fi-sr-sack-dollar"></i>
   </div>
@@ -64,12 +67,10 @@
       Sign up
     </button>
   </div>
-
 </div>
 
 <!-- LOGIN -->
 <div id="login" class="page flex-col items-center justify-center min-h-screen">
-
   <button onclick="showPage('landing')" class="absolute top-5 left-5 text-2xl">←</button>
 
   <h2 class="text-2xl font-bold mb-6">Login</h2>
@@ -86,12 +87,10 @@
   <button onclick="showPage('forgot')" class="text-sm mt-2">
     Forgot Password?
   </button>
-
 </div>
 
 <!-- REGISTER -->
 <div id="register" class="page flex-col items-center justify-center min-h-screen">
-
   <button onclick="showPage('landing')" class="absolute top-5 left-5 text-2xl">←</button>
 
   <h2 class="text-2xl font-bold mb-6">Register</h2>
@@ -100,17 +99,15 @@
     <input id="regName" type="text" placeholder="Name" class="border p-2 rounded">
     <input id="regEmail" type="email" placeholder="Email" class="border p-2 rounded">
     <input id="regPassword" type="password" placeholder="Password" class="border p-2 rounded">
-    
+
     <button onclick="register()" class="bg-red-700 text-white py-2 rounded">
       Sign up
     </button>
   </div>
-
 </div>
 
-<!-- FORGOT PASSWORD -->
+<!-- FORGOT PASSWORD (FIX: cuma 1!) -->
 <div id="forgot" class="page flex flex-col items-center justify-center min-h-screen">
-
   <button onclick="showPage('login')" class="absolute top-5 left-5 text-2xl">←</button>
 
   <h2 class="text-xl font-bold mb-6">Lupa password</h2>
@@ -122,29 +119,10 @@
       Send link
     </button>
   </div>
-
 </div>
 
-
-<!-- FORGOT PASSWORD -->
-<div id="forgot" class="page flex flex-col items-center justify-center min-h-screen">
-
-  <button onclick="showPage('login')" class="absolute top-5 left-5 text-2xl">←</button>
-
-  <h2 class="text-xl font-bold mb-6">Lupa password</h2>
-
-  <div class="flex flex-col gap-4 w-72">
-    <input type="email" placeholder="Email" class="border p-2 rounded">
-
-    <button onclick="goLoading(() => showPage('verify'))" class="bg-red-700 text-white py-2 rounded">
-      Send link
-    </button>
-  </div>
-
-</div>
 <!-- VERIFIKASI -->
 <div id="verify" class="page flex flex-col items-center justify-center min-h-screen">
-
   <button onclick="showPage('forgot')" class="absolute top-5 left-5 text-2xl">←</button>
 
   <h2 class="text-xl font-bold mb-6">Verifikasi kode</h2>
@@ -159,11 +137,10 @@
   <button onclick="goLoading(() => showPage('reset'))" class="bg-red-700 px-6 py-2 rounded text-white">
     Send
   </button>
-
 </div>
+
 <!-- RESET -->
 <div id="reset" class="page flex flex-col items-center justify-center min-h-screen">
-
   <button onclick="showPage('login')" class="absolute top-5 left-5 text-2xl">←</button>
 
   <h2 class="text-xl font-bold mb-6">Reset Password</h2>
@@ -176,8 +153,9 @@
       Save
     </button>
   </div>
-
 </div>
+
+<!-- HUBUNGKAN JS -->
 <script src="./script.js"></script>
 
 </body>
